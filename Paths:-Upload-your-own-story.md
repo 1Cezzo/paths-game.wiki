@@ -15,6 +15,7 @@ You have to follow these steps to upload your own story:
 6. A block ends with a blank line
 
 If you want to add actions to a link, this is how you do it: 
-To add one or more actions to a link, you place them under the link to connect them to the link. In the example, the actions gold: +10 and gold: +20 
-are executed when you press the Go To Passage 3 link.
-The actions consist of an apostrophe at the start, then the action type (health, gold, score or inventory), followed by a colon, space, then the value and a closing apostrophe. The value can be either negative or positive, gold: -20 removes 20 gold for example. 
+1. To add one or more actions to a link, you place them under the link to connect them to the link. In the example, the actions gold: +10 and gold: +20 
+   are executed when you press the Go To Passage 3 link.
+2. The actions consist of an apostrophe at the start, then the action type (health, gold, score or inventory), followed by a colon, space, then the value 
+   and a closing apostrophe. The value can be either negative or positive, gold: -20 removes 20 gold for example. 
