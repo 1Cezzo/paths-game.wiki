@@ -1,1 +1,1 @@
-Welcome to the paths-game wiki!
+# Welcome to the paths-game wiki!
