@@ -23,5 +23,5 @@ If you want to add actions to a link, this is how you do it:
    choose from in create character, for example *inventory: +Sword*, or you can use the items from this list: 
 
 ![Example of story](https://gyazo.com/4d9f84ca4c3c698d57f321f127832cde/raw)
-4. For example: *inventory: +Dragon Claws*, will add the item dragon claws to your inventory. This is case insensitive.
 
+4. For example: *inventory: +Dragon Claws*, will add the item dragon claws to your inventory. This is case insensitive.
