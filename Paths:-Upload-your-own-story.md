@@ -18,4 +18,10 @@ If you want to add actions to a link, this is how you do it:
 1. To add one or more actions to a link, you place them under the link to connect them to the link. In the example, the actions gold: +10 and gold: +20 
    are executed when you press the Go To Passage 3 link.
 2. The actions consist of an apostrophe at the start, then the action type (health, gold, score or inventory), followed by a colon, space, then the value 
-   and a closing apostrophe. The value can be either negative or positive, gold: -20 removes 20 gold for example. 
+   and a closing apostrophe. The value can be either negative or positive, gold: -20 removes 20 gold for example.
+3. If you want to add an item to the inventory, and want it to be represented with the image of the item and not the text, you can use the items you 
+   choose from in create character, for example *inventory: +Sword*, or you can use the items from this list: 
+
+![Example of story](https://gyazo.com/4d9f84ca4c3c698d57f321f127832cde/raw)
+4. For example: *inventory: +Dragon Claws*, will add the item dragon claws to your inventory. This is case insensitive.
+
